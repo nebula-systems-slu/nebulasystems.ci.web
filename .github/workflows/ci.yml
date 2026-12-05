@@ -75,7 +75,7 @@ jobs:
         run: npm run build
 
       - name: Configurar credenciais AWS
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
           # Secret (não variable) porque o ARN carrega o ID da conta.
           role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE }}
